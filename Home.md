@@ -1,5 +1,7 @@
+![](![](http://i.imgur.com/MRMtzcc.png))
+
 Welcome to the happy-hour-app wiki!
-![](http://i.imgur.com/MRMtzcc.png)
+
 Key fuctions:
 
 User can search happy hour on a list or a map.
